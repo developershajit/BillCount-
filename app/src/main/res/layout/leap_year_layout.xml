@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LeapYear"
+    android:orientation="vertical"
+    android:background="@color/LightBlue"
+
+    >
+
+
+  <RelativeLayout
+      android:layout_width="match_parent"
+      android:layout_height="160dp"
+      android:elevation="@dimen/cardview_default_elevation"
+      android:layout_marginHorizontal="30dp"
+      android:layout_marginTop="30dp"
+      android:background="#A4D3EE"
+      >
+
+
+      <TextView
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:text="Leap Year"
+          android:textSize="30sp"
+          android:gravity="center"
+          android:textColor="#A74CAB"
+          android:elevation="@dimen/cardview_default_elevation"
+
+          />
+
+
+
+  </RelativeLayout>
+
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="150dp"
+        android:layout_marginTop="50dp"
+        android:background="#A4D3EE"
+
+        >
+
+        <EditText
+            android:id="@+id/edLeap"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Please Year Input"
+            android:gravity="center"
+            android:textColorHint="#A74CAB"
+            android:inputType="numberDecimal"
+            android:textColor="#A74CAB"
+            android:background="@android:color/transparent"
+
+            />
+
+
+    </RelativeLayout>
+
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginTop="30dp"
+        android:background="#A4D3EE"
+        >
+
+
+        <TextView
+            android:id="@+id/TvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textSize="30sp"
+            android:gravity="center"
+            android:textColor="#A74CAB"
+            android:elevation="@dimen/cardview_default_elevation"
+
+            />
+
+
+    </RelativeLayout>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginTop="30dp"
+        android:background="#A4D3EE"
+        android:elevation="@dimen/cardview_compat_inset_shadow"
+        android:text="Click Now"
+        android:textSize="30sp"
+        android:textColor="#A74CAB"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LinearLayout>

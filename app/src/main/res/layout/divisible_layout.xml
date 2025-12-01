@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DivisibleActivity"
+    android:orientation="vertical"
+    android:background="@color/LightGreen"
+    >
+
+
+   <RelativeLayout
+       android:layout_width="match_parent"
+       android:layout_height="170dp"
+       android:elevation="@dimen/cardview_default_elevation"
+       android:layout_marginHorizontal="30dp"
+       android:layout_marginTop="30dp"
+       android:background="#A9EAF4"
+
+
+       >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="Divisible Clause"
+        android:textSize="30sp"
+        android:gravity="center"
+        android:textColor="#009688"
+        android:elevation="@dimen/cardview_default_elevation"
+
+        />
+
+
+
+   </RelativeLayout>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:layout_marginTop="40dp"
+        android:layout_marginRight="100dp"
+        android:layout_marginLeft="30dp"
+        android:background="#A9EAF4"
+
+        >
+
+        <EditText
+            android:id="@+id/edInput"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Please Number Input"
+            android:inputType="numberDecimal"
+            android:textColorHint="#009688"
+            android:textColor="#009688"
+            android:gravity="center"
+            android:background="@android:color/transparent"
+
+            />
+
+
+    </RelativeLayout>
+
+
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginTop="20dp"
+        android:background="#A9EAF4"
+
+
+        >
+
+        <TextView
+            android:id="@+id/TvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textSize="30sp"
+            android:gravity="center"
+            android:textColor="#009688"
+            android:elevation="@dimen/cardview_default_elevation"
+
+            />
+
+
+
+    </RelativeLayout>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginTop="20dp"
+        android:background="#A9EAF4"
+        android:layout_marginHorizontal="30dp"
+        android:text="Click Now"
+        android:textSize="30sp"
+        android:textColor="#009688"
+        android:elevation="@dimen/cardview_compat_inset_shadow"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LinearLayout>

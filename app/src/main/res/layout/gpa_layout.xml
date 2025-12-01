@@ -1,0 +1,771 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Gpa"
+    >
+
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:orientation="vertical"
+       android:background="@color/LightGra"
+       >
+
+
+       <RelativeLayout
+           android:layout_width="match_parent"
+           android:layout_height="130dp"
+           android:elevation="@dimen/cardview_default_elevation"
+           android:layout_marginHorizontal="15dp"
+           android:layout_marginTop="30dp"
+           android:background="@drawable/backgroungpa"
+           >
+
+
+           <TextView
+               android:layout_width="match_parent"
+               android:layout_height="match_parent"
+               android:text="GPA GRADE"
+               android:textSize="30sp"
+               android:gravity="center"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_default_elevation"
+
+               />
+
+       </RelativeLayout>
+
+
+       <LinearLayout
+           android:id="@+id/mylay"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="vertical"
+           android:layout_marginTop="20dp"
+           android:layout_marginHorizontal="15dp"
+           android:background="@drawable/backgroungpa"
+           android:visibility="visible"
+
+           >
+
+
+       <LinearLayout
+         android:layout_width="match_parent"
+         android:layout_height="60dp"
+         android:orientation="horizontal"
+         android:weightSum="2"
+         android:elevation="@dimen/cardview_default_elevation"
+         >
+
+
+         <TextView
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent"
+             android:layout_weight="1"
+             android:text="All Subject"
+             android:textSize="30sp"
+             android:gravity="center"
+             android:textColor="@color/Pink"
+             android:elevation="@dimen/cardview_default_elevation"
+            />
+
+         <View
+             android:layout_width="2dp"
+             android:layout_height="match_parent"
+             android:background="@color/purple"
+             />
+
+
+         <TextView
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent"
+             android:layout_weight="1"
+             android:text="Marks"
+             android:textSize="30sp"
+             android:gravity="center"
+             android:textColor="@color/Pink"
+             android:elevation="@dimen/cardview_default_elevation"
+             />
+
+
+
+
+     </LinearLayout>
+
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="60dp"
+           android:orientation="horizontal"
+           android:weightSum="2"
+           android:elevation="@dimen/cardview_default_elevation"
+
+           >
+
+           <TextView
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:text="MathMatics"
+               android:textSize="30sp"
+               android:gravity="center"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_default_elevation"
+               />
+
+           <View
+               android:layout_width="2dp"
+               android:layout_height="match_parent"
+               android:background="@color/purple"
+               />
+
+
+           <EditText
+               android:id="@+id/edmath"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:background="@android:color/transparent"
+               android:hint="Math Input Marks"
+               android:gravity="center"
+               android:textColorHint="@color/Pink"
+               android:inputType="numberDecimal"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_compat_inset_shadow"
+
+               />
+
+
+
+
+       </LinearLayout>
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="60dp"
+           android:orientation="horizontal"
+           android:weightSum="2"
+           android:elevation="@dimen/cardview_default_elevation"
+           >
+
+           <TextView
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:text="English"
+               android:textSize="30sp"
+               android:gravity="center"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_default_elevation"
+               />
+
+           <View
+               android:layout_width="2dp"
+               android:layout_height="match_parent"
+               android:background="@color/purple"
+               />
+
+
+           <EditText
+               android:id="@+id/edenglish"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:background="@android:color/transparent"
+               android:hint="English Input Marks"
+               android:gravity="center"
+               android:textColorHint="@color/Pink"
+               android:inputType="numberDecimal"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_compat_inset_shadow"
+
+               />
+
+
+       </LinearLayout>
+
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="60dp"
+           android:orientation="horizontal"
+           android:weightSum="2"
+           android:elevation="@dimen/cardview_default_elevation"
+           >
+
+           <TextView
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:text="Biology"
+               android:textSize="30sp"
+               android:gravity="center"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_default_elevation"
+               />
+
+           <View
+               android:layout_width="2dp"
+               android:layout_height="match_parent"
+               android:background="@color/purple"
+               />
+
+
+           <EditText
+               android:id="@+id/edbiology"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:background="@android:color/transparent"
+               android:hint="Biology Input Marks"
+               android:gravity="center"
+               android:textColorHint="@color/Pink"
+               android:inputType="numberDecimal"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_compat_inset_shadow"
+
+               />
+
+
+       </LinearLayout>
+
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="60dp"
+           android:orientation="horizontal"
+           android:weightSum="2"
+           android:elevation="@dimen/cardview_default_elevation"
+           >
+
+           <TextView
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:elevation="@dimen/cardview_default_elevation"
+               android:gravity="center"
+               android:text="Physics"
+               android:textColor="@color/Pink"
+               android:textSize="30sp" />
+
+           <View
+               android:layout_width="2dp"
+               android:layout_height="match_parent"
+               android:background="@color/purple"
+               />
+
+
+           <EditText
+               android:id="@+id/edphysics"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:background="@android:color/transparent"
+               android:hint="Physics Input Marks"
+               android:gravity="center"
+               android:textColorHint="@color/Pink"
+               android:inputType="numberDecimal"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_compat_inset_shadow"
+
+               />
+
+
+       </LinearLayout>
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="60dp"
+           android:orientation="horizontal"
+           android:weightSum="2"
+           android:elevation="@dimen/cardview_default_elevation"
+           >
+
+           <TextView
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:text="Chemistry"
+               android:textSize="30sp"
+               android:gravity="center"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_default_elevation"
+               />
+
+           <View
+               android:layout_width="2dp"
+               android:layout_height="match_parent"
+               android:background="@color/purple"
+               />
+
+
+           <EditText
+               android:id="@+id/edchemistry"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_weight="1"
+               android:background="@android:color/transparent"
+               android:hint="chem Input Marks"
+               android:gravity="center"
+               android:textColorHint="@color/Pink"
+               android:inputType="numberDecimal"
+               android:textColor="@color/Pink"
+               android:elevation="@dimen/cardview_compat_inset_shadow"
+
+               />
+
+
+       </LinearLayout>
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:orientation="horizontal"
+               android:weightSum="2"
+               android:elevation="@dimen/cardview_default_elevation"
+               >
+
+
+               <TextView
+                   android:id="@+id/resultid"
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:text="Result"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+
+
+
+
+
+           </LinearLayout>
+
+
+
+       </LinearLayout>
+
+
+
+       <LinearLayout
+           android:id="@+id/mylay2"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="vertical"
+           android:layout_marginTop="20dp"
+           android:layout_marginHorizontal="15dp"
+           android:background="@drawable/backgroungpa"
+           android:visibility="gone"
+           >
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:orientation="horizontal"
+               android:weightSum="2"
+               android:elevation="@dimen/cardview_default_elevation"
+               >
+
+
+               <TextView
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:text="All Subject"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+               <View
+                   android:layout_width="2dp"
+                   android:layout_height="match_parent"
+                   android:background="@color/purple"
+                   />
+
+
+               <TextView
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:text="Grade"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+
+
+
+           </LinearLayout>
+
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:orientation="horizontal"
+               android:weightSum="2"
+               android:elevation="@dimen/cardview_default_elevation"
+
+               >
+
+               <TextView
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:text="MathMatics"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+               <View
+                   android:layout_width="2dp"
+                   android:layout_height="match_parent"
+                   android:background="@color/purple"
+                   />
+
+               <TextView
+                   android:id="@+id/mathgrade"
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+
+
+           </LinearLayout>
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:orientation="horizontal"
+               android:weightSum="2"
+               android:elevation="@dimen/cardview_default_elevation"
+               >
+
+               <TextView
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:text="English"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+               <View
+                   android:layout_width="2dp"
+                   android:layout_height="match_parent"
+                   android:background="@color/purple"
+                   />
+
+               <TextView
+                   android:id="@+id/enggrade"
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+
+
+
+
+           </LinearLayout>
+
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:orientation="horizontal"
+               android:weightSum="2"
+               android:elevation="@dimen/cardview_default_elevation"
+               >
+
+               <TextView
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:text="Biology"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+               <View
+                   android:layout_width="2dp"
+                   android:layout_height="match_parent"
+                   android:background="@color/purple"
+                   />
+
+
+               <TextView
+                   android:id="@+id/biograde"
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+
+
+           </LinearLayout>
+
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:orientation="horizontal"
+               android:weightSum="2"
+               android:elevation="@dimen/cardview_default_elevation"
+               >
+
+               <TextView
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   android:gravity="center"
+                   android:text="Physics"
+                   android:textColor="@color/Pink"
+                   android:textSize="30sp" />
+
+               <View
+                   android:layout_width="2dp"
+                   android:layout_height="match_parent"
+                   android:background="@color/purple"
+                   />
+
+               <TextView
+                   android:id="@+id/phygrade"
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+
+
+           </LinearLayout>
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:orientation="horizontal"
+               android:weightSum="2"
+               android:elevation="@dimen/cardview_default_elevation"
+               >
+
+               <TextView
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:text="Chemistry"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+               <View
+                   android:layout_width="2dp"
+                   android:layout_height="match_parent"
+                   android:background="@color/purple"
+                   />
+
+
+               <TextView
+                   android:id="@+id/chemgrade"
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:layout_weight="1"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+
+
+
+           </LinearLayout>
+
+           <View
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/purple"
+               />
+
+
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="80dp"
+               android:orientation="horizontal"
+               android:elevation="@dimen/cardview_default_elevation"
+               >
+
+               <TextView
+                   android:id="@+id/resultview"
+                   android:layout_width="fill_parent"
+                   android:layout_height="fill_parent"
+                   android:textSize="30sp"
+                   android:gravity="center"
+                   android:textColor="@color/Pink"
+                   android:elevation="@dimen/cardview_default_elevation"
+                   />
+
+
+
+           </LinearLayout>
+
+
+
+       </LinearLayout>
+
+
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="20dp"
+           android:layout_marginBottom="120dp"
+           />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   </LinearLayout>
+
+
+</ScrollView>
